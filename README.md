@@ -2,4 +2,4 @@
 
 Dylan Ernst — Software Engineer.
 
-My current resume lives here as a PDF.
+My current generalized resume lives here as a PDF.
